@@ -3,7 +3,7 @@
 This archetype allows you to generate a template for a web application that
 uses Apache Click, based on the sample web application.
 
-## Create a project NOW using the remote repository
+## Create a project using the remote repository
 
     
     
